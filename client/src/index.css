@@ -1,0 +1,359 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    margin: 0;
+    background: #fff1f4;
+    color: #2b1d25;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    letter-spacing: 0;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p {
+    margin: 0;
+  }
+
+  button,
+  input,
+  textarea {
+    font: inherit;
+  }
+
+  ::selection {
+    background: #c33a5b;
+    color: #fffdf8;
+  }
+}
+
+@layer components {
+  .app-background {
+    position: relative;
+    background:
+      linear-gradient(135deg, rgba(255, 215, 189, 0.38) 0%, rgba(255, 250, 246, 0.74) 42%, rgba(255, 241, 244, 0.96) 100%),
+      repeating-linear-gradient(90deg, rgba(43, 29, 37, 0.035) 0, rgba(43, 29, 37, 0.035) 1px, transparent 1px, transparent 96px),
+      #fff1f4;
+  }
+
+  .brand-mark {
+    display: inline-flex;
+    height: 2.25rem;
+    width: 2.25rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(43, 29, 37, 0.12);
+    border-radius: 8px;
+    background: #fffaf6;
+    color: #c33a5b;
+    box-shadow: 0 10px 30px rgba(123, 38, 65, 0.1);
+  }
+
+  .hero-scene {
+    position: relative;
+    background-image:
+      linear-gradient(90deg, rgba(61, 28, 42, 0.88) 0%, rgba(123, 38, 65, 0.58) 48%, rgba(123, 38, 65, 0.08) 100%),
+      url('/letter-hero.png');
+    background-position: center;
+    background-size: cover;
+    border: 1px solid rgba(123, 38, 65, 0.18);
+    box-shadow: 0 24px 70px rgba(123, 38, 65, 0.2);
+  }
+
+  .love-note-card {
+    border: 1px solid rgba(195, 58, 91, 0.16);
+    border-radius: 8px;
+    background: rgba(255, 250, 246, 0.9);
+    color: #7b2641;
+    box-shadow: 0 18px 46px rgba(43, 29, 37, 0.16);
+    backdrop-filter: blur(12px);
+  }
+
+  .surface-panel {
+    border: 1px solid rgba(123, 38, 65, 0.12);
+    border-radius: 8px;
+    background: rgba(255, 250, 246, 0.9);
+    box-shadow: 0 20px 60px rgba(123, 38, 65, 0.1);
+    backdrop-filter: blur(14px);
+  }
+
+  .letter-sheet {
+    position: relative;
+    border: 1px solid rgba(123, 38, 65, 0.13);
+    border-radius: 8px;
+    background:
+      linear-gradient(90deg, rgba(195, 58, 91, 0.14) 0 1px, transparent 1px 100%),
+      repeating-linear-gradient(180deg, transparent 0 31px, rgba(123, 38, 65, 0.055) 31px 32px),
+      #fffaf6;
+    background-size: 64px 100%, 100% 32px, auto;
+    box-shadow: 0 18px 55px rgba(123, 38, 65, 0.13);
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .btn-on-photo {
+    display: inline-flex;
+    min-height: 2.85rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    border-radius: 8px;
+    padding: 0.78rem 1.05rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1;
+    transition: transform 160ms ease, background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+  }
+
+  .btn-primary {
+    border: 1px solid #c33a5b;
+    background: linear-gradient(135deg, #d84b6d, #a92f51);
+    color: #fffaf6;
+    box-shadow: 0 14px 30px rgba(195, 58, 91, 0.24);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    background: linear-gradient(135deg, #c33a5b, #8f2949);
+    box-shadow: 0 16px 34px rgba(195, 58, 91, 0.32);
+  }
+
+  .btn-secondary {
+    border: 1px solid rgba(123, 38, 65, 0.16);
+    background: rgba(255, 250, 246, 0.84);
+    color: #2b1d25;
+  }
+
+  .btn-secondary:hover {
+    transform: translateY(-1px);
+    border-color: rgba(195, 58, 91, 0.28);
+    background: #fffaf6;
+  }
+
+  .btn-on-photo {
+    border: 1px solid rgba(255, 250, 246, 0.42);
+    background: rgba(255, 250, 246, 0.1);
+    color: #fffaf6;
+    backdrop-filter: blur(10px);
+  }
+
+  .btn-on-photo:hover {
+    background: rgba(255, 250, 246, 0.18);
+  }
+
+  .field-label {
+    display: block;
+    color: #75606a;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0;
+    text-transform: uppercase;
+  }
+
+  .text-input,
+  .textarea-input {
+    width: 100%;
+    border: 1px solid rgba(123, 38, 65, 0.17);
+    border-radius: 8px;
+    background: #fffaf6;
+    color: #2b1d25;
+    outline: none;
+    transition: border-color 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+  }
+
+  .text-input {
+    min-height: 3rem;
+    padding: 0.8rem 0.95rem;
+  }
+
+  .textarea-input {
+    min-height: 20rem;
+    resize: vertical;
+    padding: 1rem;
+    font-family: "Special Elite", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    line-height: 1.75;
+  }
+
+  .text-input::placeholder,
+  .textarea-input::placeholder {
+    color: rgba(117, 96, 106, 0.64);
+  }
+
+  .text-input:focus,
+  .textarea-input:focus {
+    border-color: #c33a5b;
+    box-shadow: 0 0 0 4px rgba(195, 58, 91, 0.13);
+  }
+
+  .icon-button {
+    display: inline-flex;
+    height: 3rem;
+    min-width: 3rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(123, 38, 65, 0.16);
+    border-radius: 8px;
+    background: #fffaf6;
+    color: #2b1d25;
+    transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+  }
+
+  .icon-button:hover {
+    transform: translateY(-1px);
+    border-color: rgba(195, 58, 91, 0.28);
+    background: #fff1f4;
+  }
+
+  .share-option {
+    display: flex;
+    min-height: 5rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    border: 1px solid rgba(123, 38, 65, 0.12);
+    border-radius: 8px;
+    background: #fffaf6;
+    color: #2b1d25;
+    font-size: 0.9rem;
+    font-weight: 700;
+    transition: transform 160ms ease, border-color 160ms ease, background-color 160ms ease;
+  }
+
+  .share-option:hover {
+    transform: translateY(-1px);
+    border-color: rgba(195, 58, 91, 0.32);
+    background: #fff1f4;
+  }
+
+  .loading-dot {
+    height: 0.65rem;
+    width: 0.65rem;
+    border-radius: 999px;
+    background: currentColor;
+    animation: pulse 0.9s ease-in-out infinite;
+  }
+
+  .envelope-visual {
+    position: relative;
+    height: 15rem;
+    width: min(22rem, 82vw);
+    margin: 0 auto;
+    perspective: 900px;
+  }
+
+  .envelope-back,
+  .envelope-front,
+  .envelope-flap-modern {
+    position: absolute;
+    inset: 0;
+    border-radius: 8px;
+  }
+
+  .envelope-back {
+    border: 1px solid rgba(195, 58, 91, 0.18);
+    background: linear-gradient(145deg, #fff7fa 0%, #ffdce5 46%, #ffb7c8 100%);
+    box-shadow: 0 22px 60px rgba(123, 38, 65, 0.2);
+  }
+
+  .envelope-note {
+    position: absolute;
+    left: 8%;
+    right: 8%;
+    top: 20%;
+    height: 72%;
+    border-radius: 6px;
+    background: #fffaf6;
+    box-shadow: 0 12px 30px rgba(123, 38, 65, 0.15);
+    transform: translateY(38%);
+    transition: transform 900ms ease 320ms;
+  }
+
+  .envelope-note p {
+    padding-top: 2rem;
+    text-align: center;
+    font-family: Caveat, Georgia, serif;
+    color: #75606a;
+  }
+
+  .envelope-front {
+    clip-path: polygon(0 30%, 50% 70%, 100% 30%, 100% 100%, 0 100%);
+    background:
+      linear-gradient(145deg, rgba(255, 255, 255, 0.28), transparent 42%),
+      linear-gradient(165deg, #ffc8d5 0%, #f59cb3 56%, #ea7898 100%);
+  }
+
+  .envelope-flap-modern {
+    clip-path: polygon(0 0, 50% 58%, 100% 0);
+    transform-origin: top;
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.38), transparent 55%),
+      linear-gradient(145deg, #ffeaf0 0%, #ffb7c8 58%, #f28aa6 100%);
+    transition: transform 700ms ease;
+  }
+
+  .envelope-seal {
+    position: absolute;
+    left: 50%;
+    top: 45%;
+    display: flex;
+    height: 3rem;
+    width: 3rem;
+    transform: translate(-50%, -50%);
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #ff6f91, #c33a5b);
+    color: #fffaf6;
+    box-shadow: 0 10px 24px rgba(195, 58, 91, 0.28);
+    transition: opacity 300ms ease;
+  }
+
+  .envelope-visual.is-open .envelope-flap-modern {
+    transform: rotateX(180deg);
+  }
+
+  .envelope-visual.is-open .envelope-note {
+    transform: translateY(-18%);
+  }
+
+  .envelope-visual.is-open .envelope-seal {
+    opacity: 0;
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: scale(0.78);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-scene {
+    background-image:
+      linear-gradient(180deg, rgba(61, 28, 42, 0.9) 0%, rgba(123, 38, 65, 0.58) 74%, rgba(123, 38, 65, 0.18) 100%),
+      url('/letter-hero.png');
+    background-position: 61% center;
+  }
+}

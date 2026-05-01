@@ -1,0 +1,60 @@
+# ===========================================
+# Love Letters - Docker Ignore
+# Exclude unnecessary files from build
+# ===========================================
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Git
+.git/
+.gitignore
+
+# Build artifacts (these are built inside Docker)
+client/dist/
+client/build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files (secrets should be in .env, not committed)
+.env
+.env.*
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test and coverage
+coverage/
+.nyc_output/
+*.test.js
+*.spec.js
+
+# Documentation
+README.md
+docs/
+*.md
+
+# Docker files (don't re-include these in the build)
+docker-compose*.yml
+docker-build.sh
+
+# Local database files (will be mounted from volume)
+server/db/*.db
+
+# Temporary files
+tmp/
+temp/
+.cache/

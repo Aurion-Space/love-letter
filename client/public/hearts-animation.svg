@@ -1,0 +1,50 @@
+<!-- Floating Hearts Animation SVG -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 400" width="200" height="400">
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Hearts floating upward -->
+  <g filter="url(#glow)">
+    <!-- Heart 1 -->
+    <path fill="#FFB6C1" opacity="0.3">
+      <animateTransform attributeName="transform" type="translate" values="20,380; 30,50" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.5;0.3" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#FFB6C1;#FF69B4;#FFB6C1" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M10 5Q10 0 15 0Q20 0 20 5Q20 0 25 0Q30 0 30 5Q30 15 20 25Q10 15 10 5Z" fill="#FFB6C1" transform="scale(0.5)">
+      <animateTransform attributeName="transform" type="translate" values="40,760; 60,100" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.5;0.3" dur="6s" repeatCount="indefinite"/>
+    </path>
+    
+    <!-- Heart 2 -->
+    <path d="M10 5Q10 0 15 0Q20 0 20 5Q20 0 25 0Q30 0 30 5Q30 15 20 25Q10 15 10 5Z" fill="#DDA0DD" transform="scale(0.4)">
+      <animateTransform attributeName="transform" type="translate" values="100,700; 120,50" dur="8s" repeatCount="indefinite" begin="1s"/>
+      <animate attributeName="opacity" values="0.2;0.4;0.2" dur="8s" repeatCount="indefinite" begin="1s"/>
+    </path>
+    
+    <!-- Heart 3 -->
+    <path d="M10 5Q10 0 15 0Q20 0 20 5Q20 0 25 0Q30 0 30 5Q30 15 20 25Q10 15 10 5Z" fill="#FFDAB9" transform="scale(0.6)">
+      <animateTransform attributeName="transform" type="translate" values="150,750; 170,100" dur="7s" repeatCount="indefinite" begin="2s"/>
+      <animate attributeName="opacity" values="0.25;0.45;0.25" dur="7s" repeatCount="indefinite" begin="2s"/>
+    </path>
+    
+    <!-- Heart 4 -->
+    <path d="M10 5Q10 0 15 0Q20 0 20 5Q20 0 25 0Q30 0 30 5Q30 15 20 25Q10 15 10 5Z" fill="#FF69B4" transform="scale(0.3)">
+      <animateTransform attributeName="transform" type="translate" values="80,720; 90,80" dur="5s" repeatCount="indefinite" begin="0.5s"/>
+      <animate attributeName="opacity" values="0.35;0.55;0.35" dur="5s" repeatCount="indefinite" begin="0.5s"/>
+    </path>
+    
+    <!-- Heart 5 -->
+    <path d="M10 5Q10 0 15 0Q20 0 20 5Q20 0 25 0Q30 0 30 5Q30 15 20 25Q10 15 10 5Z" fill="#E6E6FA" transform="scale(0.5)">
+      <animateTransform attributeName="transform" type="translate" values="200,680; 210,60" dur="9s" repeatCount="indefinite" begin="3s"/>
+      <animate attributeName="opacity" values="0.2;0.4;0.2" dur="9s" repeatCount="indefinite" begin="3s"/>
+    </path>
+  </g>
+</svg>
